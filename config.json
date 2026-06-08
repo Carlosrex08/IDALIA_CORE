@@ -1,0 +1,23 @@
+{
+  "modelo": "qwen2.5-coder:3b",
+  "nombre_ia": "IDALIA",
+  "idioma": "es",
+  "max_tokens": 1024,
+  "temperatura": 0.7,
+  "estado_inicial": "idle",
+  "workspace": "workspace/",
+  "puerto_dashboard": 7890,
+  "max_tareas_cola": 50,
+  "max_reintentos": 3,
+  "log_nivel": "INFO",
+  "screenshot_intervalo_seg": 5,
+  "skills_activos": [
+    "motor",
+    "vision",
+    "archivos",
+    "navegador",
+    "ventanas",
+    "sistema",
+    "lanzador"
+  ]
+}
